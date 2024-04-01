@@ -45,35 +45,4 @@ int main() {
 ```
 
 
-### API
-
-## Registry
-
-##### register_class
-With this function you can register a class/struct.
-It takes an template within it an Type.
-```c++
-template<>
-Typeinfo& register_class();
-```
-Example:
-```c++
-
-struct Dummy {
-
-};
-
-Registry registry;
-
-registry.register_class<Dummy>();
-```
-
-
-#### print_current_register
-Prints out the current data inside of the Registry formatted in text.
-NOTE: this function is for testing for now and could be removed later on.
-```c++
-void print_current_register();
-```
-
 
